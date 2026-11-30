@@ -22,7 +22,6 @@
             android:scrollbars="vertical"
             app:cardElevation="20dp"
             android:foreground="?android:attr/selectableItemBackground">
-
             
             <LinearLayout
                 android:layout_width="match_parent"
